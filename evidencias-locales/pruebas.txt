@@ -1,0 +1,17 @@
+
+> securedev-ocy1102@1.0.0 test
+> node --test
+
+✔ publica las cabeceras del control preventivo (19.017144ms)
+✔ escapa caracteres de una consulta de texto (3.426757ms)
+✔ rechaza entradas repetidas y que exceden el máximo (3.146605ms)
+✔ publica la salud y un contador de respuestas (4.786748ms)
+✔ limita los métodos HTTP al alcance de la aplicación (2.702224ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 153.388112

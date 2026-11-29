@@ -1,0 +1,7 @@
+Fecha UTC 2026-11-26T00:55:42Z
+Node.js v24.22.3
+npm 11.19.1
+Semgrep 1.125.0
+03016272de4b707ecf2ff0c600d0d5f98c94f6a86ad261a753a4f2c5aa0260aa  server.js
+958e79303e685fff48ec595715d5522ad60719748091a394c118e953d9d6dccc  package-lock.json
+e54d4ea3d2a1c5f136f3e0af5860e53ebd1e00a62b442e9dde786976a42a5c15  security/semgrep.yml
