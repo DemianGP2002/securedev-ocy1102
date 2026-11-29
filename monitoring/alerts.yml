@@ -1,0 +1,11 @@
+groups:
+  - name: securedev
+    rules:
+      - alert: SecureDevNoDisponible
+        expr: up{job="securedev"} == 0
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: Prometheus no puede leer las métricas de SecureDev
+          description: Verificar el servicio app, su salud y la conectividad de Prometheus.

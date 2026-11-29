@@ -1,0 +1,20 @@
+rules:
+  - id: securedev-no-eval
+    languages: [javascript]
+    severity: ERROR
+    message: Elimina la evaluación dinámica de cadenas.
+    pattern: eval(...)
+  - id: securedev-no-direct-url-reflection
+    languages: [javascript]
+    severity: ERROR
+    message: Valida y escapa la entrada cuando se incluya como texto HTML.
+    mode: taint
+    pattern-sources:
+      - pattern: $URL.searchParams.get(...)
+      - pattern: $URL.searchParams.getAll(...)
+    pattern-sanitizers:
+      - pattern: escapeHtml(...)
+    pattern-sinks:
+      - patterns:
+          - pattern: send($RESPONSE, $STATUS, 'text/html; charset=utf-8', $BODY)
+          - focus-metavariable: $BODY
